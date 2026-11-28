@@ -1,33 +1,32 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T08:37:48+09:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:11:08+09:00",
   "flow": "primary",
   "event": {
-    "year": "1983",
-    "text": "衆議院解散（田中判決解散）。"
+    "year": "2017",
+    "text": "横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退。"
   },
   "today_topic": {
-    "text": "1983年 - 衆議院解散（田中判決解散）。",
+    "text": "2017年 - 横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退。",
     "keywords_ja": [
-      "衆議院解散",
-      "田中判決解散"
+      "横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退"
     ],
     "keywords_en": [
-      "衆議院解散（田中判決解散）"
+      "横綱日馬富士"
     ]
   },
   "paper": {
-    "title": "Recent Chinese Books in Ming Studies",
-    "author": "Xie, Y.",
+    "title": "アメリカの排日運動と日米関係 = Amerika No Hainichi Undō to Nichibei Kankei [the Anti-Japanese Movement in America and Us-Japan Relations]: 「排日移民法」はなぜ成立した か = Hainichi Iminhō Wa Naze Seiritsushitaka [The Reason Behind the Japanese Exclusion]. Asahi Sensho, 942.",
+    "author": "Kawamura, N.",
     "authors": [
-      "Xie, Y."
+      "Kawamura, N."
     ],
     "connection": "",
-    "journal": "Ming Studies",
-    "issn": "0147-037X",
-    "year": 2018,
-    "doi": "10.1080/0147037x.2018.1510133",
-    "doi_url": "https://doi.org/10.1080/0147037x.2018.1510133",
+    "journal": "Pacific Affairs",
+    "issn": "0030-851X",
+    "year": 2017,
+    "doi": "10.1080/17153379.2017.12557805",
+    "doi_url": "https://doi.org/10.1080/17153379.2017.12557805",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"

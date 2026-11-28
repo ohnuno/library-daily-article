@@ -1,0 +1,42 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T07:11:08+09:00",
+  "flow": "primary",
+  "event": {
+    "year": "2017",
+    "text": "横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退。"
+  },
+  "today_topic": {
+    "text": "2017年 - 横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退。",
+    "keywords_ja": [
+      "横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退"
+    ],
+    "keywords_en": [
+      "横綱日馬富士"
+    ]
+  },
+  "paper": {
+    "title": "アメリカの排日運動と日米関係 = Amerika No Hainichi Undō to Nichibei Kankei [the Anti-Japanese Movement in America and Us-Japan Relations]: 「排日移民法」はなぜ成立した か = Hainichi Iminhō Wa Naze Seiritsushitaka [The Reason Behind the Japanese Exclusion]. Asahi Sensho, 942.",
+    "author": "Kawamura, N.",
+    "authors": [
+      "Kawamura, N."
+    ],
+    "connection": "",
+    "journal": "Pacific Affairs",
+    "issn": "0030-851X",
+    "year": 2017,
+    "doi": "10.1080/17153379.2017.12557805",
+    "doi_url": "https://doi.org/10.1080/17153379.2017.12557805",
+    "abstract_original": "",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}
