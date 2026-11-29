@@ -1,32 +1,32 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T07:11:08+09:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T07:12:30+09:00",
   "flow": "primary",
   "event": {
-    "year": "2017",
-    "text": "横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退。"
+    "year": "1967",
+    "text": "南イエメンがイギリスから独立。"
   },
   "today_topic": {
-    "text": "2017年 - 横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退。",
+    "text": "1967年 - 南イエメンがイギリスから独立。",
     "keywords_ja": [
-      "横綱日馬富士が巡業中に起こした暴行事件への責任を取り引退"
+      "南イエメンがイギリスから独立"
     ],
     "keywords_en": [
-      "横綱日馬富士"
+      "南イエメン"
     ]
   },
   "paper": {
-    "title": "アメリカの排日運動と日米関係 = Amerika No Hainichi Undō to Nichibei Kankei [the Anti-Japanese Movement in America and Us-Japan Relations]: 「排日移民法」はなぜ成立した か = Hainichi Iminhō Wa Naze Seiritsushitaka [The Reason Behind the Japanese Exclusion]. Asahi Sensho, 942.",
-    "author": "Kawamura, N.",
+    "title": "Nanfang de xiangxiang: Huanjing, Shenti, Jibing, Quanqiuhua gonggou xiade jinshi Huanan 南方的想像: 環境、身體、疾病、全球化共構下的近世華南 (A South Imagined: China’s “South” Co-produced by Environment, Body, Diseases, and Globalization in the Modern Period).",
+    "author": "Ma, L.",
     "authors": [
-      "Kawamura, N."
+      "Ma, L."
     ],
     "connection": "",
-    "journal": "Pacific Affairs",
-    "issn": "0030-851X",
-    "year": 2017,
-    "doi": "10.1080/17153379.2017.12557805",
-    "doi_url": "https://doi.org/10.1080/17153379.2017.12557805",
+    "journal": "Chinese Studies in History",
+    "issn": "0009-4633",
+    "year": 2026,
+    "doi": "10.1080/00094633.2026.2710593",
+    "doi_url": "https://doi.org/10.1080/00094633.2026.2710593",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
