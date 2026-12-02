@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T14:58:27+09:00",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T22:10:35+09:00",
   "flow": "primary",
   "event": {
     "year": "1990",
-    "text": "英仏海峡トンネルが貫通。"
+    "text": "TBS記者の秋山豊寛がソビエト連邦の宇宙船ソユーズTM-11号で宇宙へ飛び立つ。日本人初、ジャーナリストとして世界初の宇宙飛行となった。"
   },
   "today_topic": {
-    "text": "1990年 - 英仏海峡トンネルが貫通。",
+    "text": "1990年 - TBS記者の秋山豊寛がソビエト連邦の宇宙船ソユーズTM-11号で宇宙へ飛び立つ。日本人初、ジャーナリストとして世界初の宇宙飛行となった。",
     "keywords_ja": [
-      "英仏海峡トンネルが貫通"
+      "記者の秋山豊寛がソビエト連邦の宇宙船ソユーズ",
+      "号で宇宙へ飛び立つ",
+      "日本人初",
+      "ジャーナリストとして世界初の宇宙飛行となった"
     ],
     "keywords_en": [
-      "英仏海峡トンネル"
+      "TBS記者"
     ]
   },
   "paper": {
-    "title": "Fanghai zhi dao: Mingdai zhili fanghai yanjiu",
-    "author": "Guang, M.",
-    "authors": [
-      "Guang, M."
-    ],
+    "title": "Excerpt from the Journal of Allan Ross, TBS co-Founder",
+    "author": "",
+    "authors": [],
     "connection": "",
-    "journal": "Chinese Studies in History",
-    "issn": "0009-4633",
-    "year": 2025,
-    "doi": "10.1080/00094633.2025.2497173",
-    "doi_url": "https://doi.org/10.1080/00094633.2025.2497173",
+    "journal": "The Black Scholar",
+    "issn": "0006-4246",
+    "year": 2020,
+    "doi": "10.1080/00064246.2020.1780865",
+    "doi_url": "https://doi.org/10.1080/00064246.2020.1780865",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
