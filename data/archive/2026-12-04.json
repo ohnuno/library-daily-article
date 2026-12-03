@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T02:23:46+09:00",
+  "flow": "primary",
+  "event": {
+    "year": "1982",
+    "text": "中華人民共和国の第五期全国人民代表大会で現行の中華人民共和国憲法が採択。"
+  },
+  "today_topic": {
+    "text": "1982年 - 中華人民共和国の第五期全国人民代表大会で現行の中華人民共和国憲法が採択。",
+    "keywords_ja": [
+      "中華人民共和国の第五期全国人民代表大会で現行の中華人民共和国憲法が採択"
+    ],
+    "keywords_en": [
+      "中華人民共和国"
+    ]
+  },
+  "paper": {
+    "title": "China’s Pathway towards Maritime Civilisation",
+    "author": "Zou, X.",
+    "authors": [
+      "Zou, X."
+    ],
+    "connection": "",
+    "journal": "Journal of Contemporary Asia",
+    "issn": "0047-2336",
+    "year": 2019,
+    "doi": "10.1080/00472336.2019.1600712",
+    "doi_url": "https://doi.org/10.1080/00472336.2019.1600712",
+    "abstract_original": "",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}

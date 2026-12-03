@@ -1,33 +1,32 @@
 {
-  "date": "2026-12-02",
-  "generated_at": "2026-12-02T22:10:35+09:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T02:23:46+09:00",
   "flow": "primary",
   "event": {
-    "year": "1990",
-    "text": "TBS記者の秋山豊寛がソビエト連邦の宇宙船ソユーズTM-11号で宇宙へ飛び立つ。日本人初、ジャーナリストとして世界初の宇宙飛行となった。"
+    "year": "1982",
+    "text": "中華人民共和国の第五期全国人民代表大会で現行の中華人民共和国憲法が採択。"
   },
   "today_topic": {
-    "text": "1990年 - TBS記者の秋山豊寛がソビエト連邦の宇宙船ソユーズTM-11号で宇宙へ飛び立つ。日本人初、ジャーナリストとして世界初の宇宙飛行となった。",
+    "text": "1982年 - 中華人民共和国の第五期全国人民代表大会で現行の中華人民共和国憲法が採択。",
     "keywords_ja": [
-      "記者の秋山豊寛がソビエト連邦の宇宙船ソユーズ",
-      "号で宇宙へ飛び立つ",
-      "日本人初",
-      "ジャーナリストとして世界初の宇宙飛行となった"
+      "中華人民共和国の第五期全国人民代表大会で現行の中華人民共和国憲法が採択"
     ],
     "keywords_en": [
-      "TBS記者"
+      "中華人民共和国"
     ]
   },
   "paper": {
-    "title": "Excerpt from the Journal of Allan Ross, TBS co-Founder",
-    "author": "",
-    "authors": [],
+    "title": "China’s Pathway towards Maritime Civilisation",
+    "author": "Zou, X.",
+    "authors": [
+      "Zou, X."
+    ],
     "connection": "",
-    "journal": "The Black Scholar",
-    "issn": "0006-4246",
-    "year": 2020,
-    "doi": "10.1080/00064246.2020.1780865",
-    "doi_url": "https://doi.org/10.1080/00064246.2020.1780865",
+    "journal": "Journal of Contemporary Asia",
+    "issn": "0047-2336",
+    "year": 2019,
+    "doi": "10.1080/00472336.2019.1600712",
+    "doi_url": "https://doi.org/10.1080/00472336.2019.1600712",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
