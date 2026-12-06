@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T07:25:43+09:00",
+  "flow": "primary",
+  "event": {
+    "year": "1988",
+    "text": "長崎市の本島等市長が市議会で、天皇に戦争責任があると発言。"
+  },
+  "today_topic": {
+    "text": "1988年 - 長崎市の本島等市長が市議会で、天皇に戦争責任があると発言。",
+    "keywords_ja": [
+      "長崎市の本島等市長が市議会で",
+      "天皇に戦争責任があると発言"
+    ],
+    "keywords_en": [
+      "長崎市"
+    ]
+  },
+  "paper": {
+    "title": "Japan's reception ofLes formes élémentaires de la vie religieuse",
+    "author": "Yamazaki 山崎 亮, M.",
+    "authors": [
+      "Yamazaki 山崎 亮, M."
+    ],
+    "connection": "",
+    "journal": "Religion",
+    "issn": "0048-721X",
+    "year": 2012,
+    "doi": "10.1080/0048721x.2011.637315",
+    "doi_url": "https://doi.org/10.1080/0048721x.2011.637315",
+    "abstract_original": "",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}
