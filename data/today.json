@@ -1,33 +1,34 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-07T07:25:43+09:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T10:22:45+09:00",
   "flow": "primary",
   "event": {
-    "year": "1988",
-    "text": "長崎市の本島等市長が市議会で、天皇に戦争責任があると発言。"
+    "year": "1995",
+    "text": "アメリカ海軍のニミッツ級航空母艦の7番艦であるジョン・C・ステニスがサンディアゴ港にて就役。"
   },
   "today_topic": {
-    "text": "1988年 - 長崎市の本島等市長が市議会で、天皇に戦争責任があると発言。",
+    "text": "1995年 - アメリカ海軍のニミッツ級航空母艦の7番艦であるジョン・C・ステニスがサンディアゴ港にて就役。",
     "keywords_ja": [
-      "長崎市の本島等市長が市議会で",
-      "天皇に戦争責任があると発言"
+      "アメリカ海軍のニミッツ級航空母艦の",
+      "番艦であるジョン・",
+      "・ステニスがサンディアゴ港にて就役"
     ],
     "keywords_en": [
-      "長崎市"
+      "アメリカ海軍"
     ]
   },
   "paper": {
-    "title": "Japan's reception ofLes formes élémentaires de la vie religieuse",
-    "author": "Yamazaki 山崎 亮, M.",
+    "title": "Du Hongtao 杜洪濤, Shugu fengyan: Mingdai Liaodong de weisuo tizhi yu junshi shehui 戍鼓烽煙: 明代遼東的衛所體制與軍事社會 (War Drum and Beacon Fire: Garrison System and Military Society in Ming Liaodong)Du Hongtao 杜洪濤, Shugu fengyan: Mingdai Liaodong de weisuo tizhi yu junshi shehui 戍鼓烽煙: 明代遼東的衛所體制與軍事社會 (War Drum and Beacon Fire: Garrison System and Military Society in Ming Liaodong). Shanghai: Shanghai Classics Publishing House, 2021. 350 pp. RMB 98.00 (paperback). ISBN: 9787573200396.",
+    "author": "Ma, Z.",
     "authors": [
-      "Yamazaki 山崎 亮, M."
+      "Ma, Z."
     ],
     "connection": "",
-    "journal": "Religion",
-    "issn": "0048-721X",
-    "year": 2012,
-    "doi": "10.1080/0048721x.2011.637315",
-    "doi_url": "https://doi.org/10.1080/0048721x.2011.637315",
+    "journal": "Chinese Studies in History",
+    "issn": "0009-4633",
+    "year": 2023,
+    "doi": "10.1080/00094633.2023.2289796",
+    "doi_url": "https://doi.org/10.1080/00094633.2023.2289796",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
