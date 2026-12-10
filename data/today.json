@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T10:22:45+09:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:50:46+09:00",
   "flow": "primary",
   "event": {
-    "year": "1995",
-    "text": "アメリカ海軍のニミッツ級航空母艦の7番艦であるジョン・C・ステニスがサンディアゴ港にて就役。"
+    "year": "1957",
+    "text": "天城山心中。天城山で、愛新覚羅溥儀の姪・愛新覚羅慧生と級友の大久保武道のピストル心中遺体を発見。"
   },
   "today_topic": {
-    "text": "1995年 - アメリカ海軍のニミッツ級航空母艦の7番艦であるジョン・C・ステニスがサンディアゴ港にて就役。",
+    "text": "1957年 - 天城山心中。天城山で、愛新覚羅溥儀の姪・愛新覚羅慧生と級友の大久保武道のピストル心中遺体を発見。",
     "keywords_ja": [
-      "アメリカ海軍のニミッツ級航空母艦の",
-      "番艦であるジョン・",
-      "・ステニスがサンディアゴ港にて就役"
+      "天城山心中",
+      "天城山で",
+      "愛新覚羅溥儀の姪・愛新覚羅慧生と級友の大久保武道のピストル心中遺体を発見"
     ],
     "keywords_en": [
-      "アメリカ海軍"
+      "天城山心中"
     ]
   },
   "paper": {
-    "title": "Du Hongtao 杜洪濤, Shugu fengyan: Mingdai Liaodong de weisuo tizhi yu junshi shehui 戍鼓烽煙: 明代遼東的衛所體制與軍事社會 (War Drum and Beacon Fire: Garrison System and Military Society in Ming Liaodong)Du Hongtao 杜洪濤, Shugu fengyan: Mingdai Liaodong de weisuo tizhi yu junshi shehui 戍鼓烽煙: 明代遼東的衛所體制與軍事社會 (War Drum and Beacon Fire: Garrison System and Military Society in Ming Liaodong). Shanghai: Shanghai Classics Publishing House, 2021. 350 pp. RMB 98.00 (paperback). ISBN: 9787573200396.",
-    "author": "Ma, Z.",
+    "title": "Kang Zhijie 康 志傑, Zhongguo Tianzhujiao caiwu jingji yanjiu (1582–1949) 中國天主教財務經濟研究 (1582–1949) (Financial and Economic Studies of Chinese Catholicism (1582–1949))",
+    "author": "Yuan, L.",
     "authors": [
-      "Ma, Z."
+      "Yuan, L."
     ],
     "connection": "",
     "journal": "Chinese Studies in History",
     "issn": "0009-4633",
-    "year": 2023,
-    "doi": "10.1080/00094633.2023.2289796",
-    "doi_url": "https://doi.org/10.1080/00094633.2023.2289796",
+    "year": 2025,
+    "doi": "10.1080/00094633.2025.2529718",
+    "doi_url": "https://doi.org/10.1080/00094633.2025.2529718",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"

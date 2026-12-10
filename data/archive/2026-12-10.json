@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:50:46+09:00",
+  "flow": "primary",
+  "event": {
+    "year": "1957",
+    "text": "天城山心中。天城山で、愛新覚羅溥儀の姪・愛新覚羅慧生と級友の大久保武道のピストル心中遺体を発見。"
+  },
+  "today_topic": {
+    "text": "1957年 - 天城山心中。天城山で、愛新覚羅溥儀の姪・愛新覚羅慧生と級友の大久保武道のピストル心中遺体を発見。",
+    "keywords_ja": [
+      "天城山心中",
+      "天城山で",
+      "愛新覚羅溥儀の姪・愛新覚羅慧生と級友の大久保武道のピストル心中遺体を発見"
+    ],
+    "keywords_en": [
+      "天城山心中"
+    ]
+  },
+  "paper": {
+    "title": "Kang Zhijie 康 志傑, Zhongguo Tianzhujiao caiwu jingji yanjiu (1582–1949) 中國天主教財務經濟研究 (1582–1949) (Financial and Economic Studies of Chinese Catholicism (1582–1949))",
+    "author": "Yuan, L.",
+    "authors": [
+      "Yuan, L."
+    ],
+    "connection": "",
+    "journal": "Chinese Studies in History",
+    "issn": "0009-4633",
+    "year": 2025,
+    "doi": "10.1080/00094633.2025.2529718",
+    "doi_url": "https://doi.org/10.1080/00094633.2025.2529718",
+    "abstract_original": "",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}
