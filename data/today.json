@@ -1,36 +1,35 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T16:46:20+09:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T15:00:56+09:00",
   "flow": "primary",
   "event": {
-    "year": "1787",
-    "text": "ペンシルベニア州がアメリカ合衆国憲法を承認し、アメリカ合衆国2番目の州となる。"
+    "year": "2004",
+    "text": "ドン・キホーテ放火事件：埼玉県さいたま市内の量販店ドンキホーテ2店舗が相次いで放火され従業員3人が焼死。"
   },
   "today_topic": {
-    "text": "1787年 - ペンシルベニア州がアメリカ合衆国憲法を承認し、アメリカ合衆国2番目の州となる。",
+    "text": "2004年 - ドン・キホーテ放火事件：埼玉県さいたま市内の量販店ドンキホーテ2店舗が相次いで放火され従業員3人が焼死。",
     "keywords_ja": [
-      "ペンシルベニア州がアメリカ合衆国憲法を承認し",
-      "アメリカ合衆国",
-      "番目の州となる"
+      "ドン・キホーテ放火事件",
+      "埼玉県さいたま市内の量販店ドンキホーテ",
+      "店舗が相次いで放火され従業員",
+      "人が焼死"
     ],
     "keywords_en": [
-      "ペンシルベニア州"
+      "ドン・キホーテ放火事件：埼玉県"
     ]
   },
   "paper": {
-    "title": "A critical discourse study of cultural and national identity (re)construction in Taiwanese high school EFL textbooks",
-    "author": "Hua, X. ほか",
+    "title": "The Unquenchable Torch: Oral Histories of 40 Rural Teachers (1949–2024) [不灭的薪火: 40位乡村教师口述实录 (1949–2024)]",
+    "author": "Wu, Q.",
     "authors": [
-      "Hua, X.",
-      "Yu, Y.",
-      "Chan, T."
+      "Wu, Q."
     ],
     "connection": "",
-    "journal": "Discourse: Studies in the Cultural Politics of Education",
-    "issn": "0159-6306",
-    "year": 2024,
-    "doi": "10.1080/01596306.2024.2412596",
-    "doi_url": "https://doi.org/10.1080/01596306.2024.2412596",
+    "journal": "History of Education",
+    "issn": "0046-760X",
+    "year": 2026,
+    "doi": "10.1080/0046760x.2026.2715604",
+    "doi_url": "https://doi.org/10.1080/0046760x.2026.2715604",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
