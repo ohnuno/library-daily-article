@@ -1,35 +1,32 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T15:00:56+09:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:48:20+09:00",
   "flow": "primary",
   "event": {
-    "year": "2004",
-    "text": "ドン・キホーテ放火事件：埼玉県さいたま市内の量販店ドンキホーテ2店舗が相次いで放火され従業員3人が焼死。"
+    "year": "1902",
+    "text": "Commercial Pacific Cable Companyがサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設。"
   },
   "today_topic": {
-    "text": "2004年 - ドン・キホーテ放火事件：埼玉県さいたま市内の量販店ドンキホーテ2店舗が相次いで放火され従業員3人が焼死。",
+    "text": "1902年 - Commercial Pacific Cable Companyがサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設。",
     "keywords_ja": [
-      "ドン・キホーテ放火事件",
-      "埼玉県さいたま市内の量販店ドンキホーテ",
-      "店舗が相次いで放火され従業員",
-      "人が焼死"
+      "がサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設"
     ],
     "keywords_en": [
-      "ドン・キホーテ放火事件：埼玉県"
+      "Commercial"
     ]
   },
   "paper": {
-    "title": "The Unquenchable Torch: Oral Histories of 40 Rural Teachers (1949–2024) [不灭的薪火: 40位乡村教师口述实录 (1949–2024)]",
-    "author": "Wu, Q.",
+    "title": "Commercial Television: Blessing or Blight? What Commercial TV Can Mean to a Country",
+    "author": "Adkins, G.",
     "authors": [
-      "Wu, Q."
+      "Adkins, G."
     ],
     "connection": "",
-    "journal": "History of Education",
-    "issn": "0046-760X",
-    "year": 2026,
-    "doi": "10.1080/0046760x.2026.2715604",
-    "doi_url": "https://doi.org/10.1080/0046760x.2026.2715604",
+    "journal": "Media Asia",
+    "issn": "0129-6612",
+    "year": 1985,
+    "doi": "10.1080/01296612.1985.11726173",
+    "doi_url": "https://doi.org/10.1080/01296612.1985.11726173",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"

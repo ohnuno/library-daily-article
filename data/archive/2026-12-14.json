@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T14:48:20+09:00",
+  "flow": "primary",
+  "event": {
+    "year": "1902",
+    "text": "Commercial Pacific Cable Companyがサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設。"
+  },
+  "today_topic": {
+    "text": "1902年 - Commercial Pacific Cable Companyがサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設。",
+    "keywords_ja": [
+      "がサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設"
+    ],
+    "keywords_en": [
+      "Commercial"
+    ]
+  },
+  "paper": {
+    "title": "Commercial Television: Blessing or Blight? What Commercial TV Can Mean to a Country",
+    "author": "Adkins, G.",
+    "authors": [
+      "Adkins, G."
+    ],
+    "connection": "",
+    "journal": "Media Asia",
+    "issn": "0129-6612",
+    "year": 1985,
+    "doi": "10.1080/01296612.1985.11726173",
+    "doi_url": "https://doi.org/10.1080/01296612.1985.11726173",
+    "abstract_original": "",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}
