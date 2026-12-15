@@ -1,32 +1,33 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T14:48:20+09:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T21:07:21+09:00",
   "flow": "primary",
   "event": {
-    "year": "1902",
-    "text": "Commercial Pacific Cable Companyがサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設。"
+    "year": "1999",
+    "text": "都営地下鉄12号線の路線名称を「大江戸線」に決定。"
   },
   "today_topic": {
-    "text": "1902年 - Commercial Pacific Cable Companyがサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設。",
+    "text": "1999年 - 都営地下鉄12号線の路線名称を「大江戸線」に決定。",
     "keywords_ja": [
-      "がサンフランシスコとハワイを結ぶ初の太平洋横断電信ケーブルを敷設"
+      "都営地下鉄",
+      "号線の路線名称を",
+      "大江戸線",
+      "に決定"
     ],
     "keywords_en": [
-      "Commercial"
+      "都営地下鉄12号線"
     ]
   },
   "paper": {
-    "title": "Commercial Television: Blessing or Blight? What Commercial TV Can Mean to a Country",
-    "author": "Adkins, G.",
-    "authors": [
-      "Adkins, G."
-    ],
+    "title": "Errata",
+    "author": "",
+    "authors": [],
     "connection": "",
-    "journal": "Media Asia",
-    "issn": "0129-6612",
-    "year": 1985,
-    "doi": "10.1080/01296612.1985.11726173",
-    "doi_url": "https://doi.org/10.1080/01296612.1985.11726173",
+    "journal": "Symbolae Osloenses",
+    "issn": "0039-7679",
+    "year": 1933,
+    "doi": "10.1080/00397673308590256",
+    "doi_url": "https://doi.org/10.1080/00397673308590256",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"

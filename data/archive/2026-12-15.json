@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T21:07:21+09:00",
+  "flow": "primary",
+  "event": {
+    "year": "1999",
+    "text": "都営地下鉄12号線の路線名称を「大江戸線」に決定。"
+  },
+  "today_topic": {
+    "text": "1999年 - 都営地下鉄12号線の路線名称を「大江戸線」に決定。",
+    "keywords_ja": [
+      "都営地下鉄",
+      "号線の路線名称を",
+      "大江戸線",
+      "に決定"
+    ],
+    "keywords_en": [
+      "都営地下鉄12号線"
+    ]
+  },
+  "paper": {
+    "title": "Errata",
+    "author": "",
+    "authors": [],
+    "connection": "",
+    "journal": "Symbolae Osloenses",
+    "issn": "0039-7679",
+    "year": 1933,
+    "doi": "10.1080/00397673308590256",
+    "doi_url": "https://doi.org/10.1080/00397673308590256",
+    "abstract_original": "",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}
