@@ -1,34 +1,35 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T21:07:21+09:00",
-  "flow": "primary",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T16:25:23+09:00",
+  "flow": "fallback-db",
   "event": {
-    "year": "1999",
-    "text": "都営地下鉄12号線の路線名称を「大江戸線」に決定。"
+    "year": "",
+    "text": "1477年（文明9年11月11日） - 大内政弘が周防国に撤兵し、応仁の乱が事実上終結する。"
   },
   "today_topic": {
-    "text": "1999年 - 都営地下鉄12号線の路線名称を「大江戸線」に決定。",
+    "text": "1477年（文明9年11月11日） - 大内政弘が周防国に撤兵し、応仁の乱が事実上終結する。",
     "keywords_ja": [
-      "都営地下鉄",
-      "号線の路線名称を",
-      "大江戸線",
-      "に決定"
+      "文明",
+      "大内政弘が周防国に撤兵し",
+      "応仁の乱が事実上終結する"
     ],
     "keywords_en": [
-      "都営地下鉄12号線"
+      "1477年（文明9年11月11"
     ]
   },
   "paper": {
-    "title": "Errata",
-    "author": "",
-    "authors": [],
+    "title": "Tiryns, Argos, Mycenae in Legend and Literature",
+    "author": "Fletcher, F.",
+    "authors": [
+      "Fletcher, F."
+    ],
     "connection": "",
-    "journal": "Symbolae Osloenses",
-    "issn": "0039-7679",
-    "year": 1933,
-    "doi": "10.1080/00397673308590256",
-    "doi_url": "https://doi.org/10.1080/00397673308590256",
-    "abstract_original": "",
+    "journal": "Greece and Rome",
+    "issn": "0017-3835",
+    "year": 1941,
+    "doi": "10.1017/s0017383500007543",
+    "doi_url": "https://doi.org/10.1017/s0017383500007543",
+    "abstract_original": "[The following paper was written originally for the last Hellenic Tour of 1939. It was delivered to an audience interested but not in the main learned, who wanted to be informed or reminded about the associations of places they were about to visit. To-day, when peaceful travel is denied to us, it may serve perhaps to recall a few pleasant memories and to awaken hopes of happier days to come.]",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
   },

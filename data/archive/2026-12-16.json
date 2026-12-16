@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T16:25:23+09:00",
+  "flow": "fallback-db",
+  "event": {
+    "year": "",
+    "text": "1477年（文明9年11月11日） - 大内政弘が周防国に撤兵し、応仁の乱が事実上終結する。"
+  },
+  "today_topic": {
+    "text": "1477年（文明9年11月11日） - 大内政弘が周防国に撤兵し、応仁の乱が事実上終結する。",
+    "keywords_ja": [
+      "文明",
+      "大内政弘が周防国に撤兵し",
+      "応仁の乱が事実上終結する"
+    ],
+    "keywords_en": [
+      "1477年（文明9年11月11"
+    ]
+  },
+  "paper": {
+    "title": "Tiryns, Argos, Mycenae in Legend and Literature",
+    "author": "Fletcher, F.",
+    "authors": [
+      "Fletcher, F."
+    ],
+    "connection": "",
+    "journal": "Greece and Rome",
+    "issn": "0017-3835",
+    "year": 1941,
+    "doi": "10.1017/s0017383500007543",
+    "doi_url": "https://doi.org/10.1017/s0017383500007543",
+    "abstract_original": "[The following paper was written originally for the last Hellenic Tour of 1939. It was delivered to an audience interested but not in the main learned, who wanted to be informed or reminded about the associations of places they were about to visit. To-day, when peaceful travel is denied to us, it may serve perhaps to recall a few pleasant memories and to awaken hopes of happier days to come.]",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}
