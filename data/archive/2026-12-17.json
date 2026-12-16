@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:42:47+09:00",
+  "flow": "primary",
+  "event": {
+    "year": "1902",
+    "text": "教科書疑獄事件で200名以上が摘発される。"
+  },
+  "today_topic": {
+    "text": "1902年 - 教科書疑獄事件で200名以上が摘発される。",
+    "keywords_ja": [
+      "教科書疑獄事件で",
+      "名以上が摘発される"
+    ],
+    "keywords_en": [
+      "教科書疑獄事件"
+    ]
+  },
+  "paper": {
+    "title": "Research on New-Style Primer Readers in the Late Qing Dynasty: From Traditional Primer Education to Modern Education [晚清新式蒙学教材研究: 从传统蒙学到现代教育]",
+    "author": "Liu, X.",
+    "authors": [
+      "Liu, X."
+    ],
+    "connection": "",
+    "journal": "History of Education",
+    "issn": "0046-760X",
+    "year": 2026,
+    "doi": "10.1080/0046760x.2026.2682867",
+    "doi_url": "https://doi.org/10.1080/0046760x.2026.2682867",
+    "abstract_original": "",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}

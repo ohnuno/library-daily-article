@@ -1,35 +1,34 @@
 {
-  "date": "2026-12-16",
-  "generated_at": "2026-12-16T16:25:23+09:00",
-  "flow": "fallback-db",
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T07:42:47+09:00",
+  "flow": "primary",
   "event": {
-    "year": "",
-    "text": "1477年（文明9年11月11日） - 大内政弘が周防国に撤兵し、応仁の乱が事実上終結する。"
+    "year": "1902",
+    "text": "教科書疑獄事件で200名以上が摘発される。"
   },
   "today_topic": {
-    "text": "1477年（文明9年11月11日） - 大内政弘が周防国に撤兵し、応仁の乱が事実上終結する。",
+    "text": "1902年 - 教科書疑獄事件で200名以上が摘発される。",
     "keywords_ja": [
-      "文明",
-      "大内政弘が周防国に撤兵し",
-      "応仁の乱が事実上終結する"
+      "教科書疑獄事件で",
+      "名以上が摘発される"
     ],
     "keywords_en": [
-      "1477年（文明9年11月11"
+      "教科書疑獄事件"
     ]
   },
   "paper": {
-    "title": "Tiryns, Argos, Mycenae in Legend and Literature",
-    "author": "Fletcher, F.",
+    "title": "Research on New-Style Primer Readers in the Late Qing Dynasty: From Traditional Primer Education to Modern Education [晚清新式蒙学教材研究: 从传统蒙学到现代教育]",
+    "author": "Liu, X.",
     "authors": [
-      "Fletcher, F."
+      "Liu, X."
     ],
     "connection": "",
-    "journal": "Greece and Rome",
-    "issn": "0017-3835",
-    "year": 1941,
-    "doi": "10.1017/s0017383500007543",
-    "doi_url": "https://doi.org/10.1017/s0017383500007543",
-    "abstract_original": "[The following paper was written originally for the last Hellenic Tour of 1939. It was delivered to an audience interested but not in the main learned, who wanted to be informed or reminded about the associations of places they were about to visit. To-day, when peaceful travel is denied to us, it may serve perhaps to recall a few pleasant memories and to awaken hopes of happier days to come.]",
+    "journal": "History of Education",
+    "issn": "0046-760X",
+    "year": 2026,
+    "doi": "10.1080/0046760x.2026.2682867",
+    "doi_url": "https://doi.org/10.1080/0046760x.2026.2682867",
+    "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
   },
