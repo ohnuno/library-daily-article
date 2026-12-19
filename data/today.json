@@ -1,33 +1,36 @@
 {
-  "date": "2026-12-17",
-  "generated_at": "2026-12-17T07:42:47+09:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T04:13:21+09:00",
   "flow": "primary",
   "event": {
-    "year": "1902",
-    "text": "教科書疑獄事件で200名以上が摘発される。"
+    "year": "2021",
+    "text": "全国宝石卸商協同組合により日本の誕生石が63年ぶりに改訂される。2月にクリソベリル・キャッツ・アイ、3月にブラッドストーンとアイオライト、4月にモルガナイト、6月にアレキサンドライト、7月にスフェーン、8月にスピネル、9月にクンツァイト、12月にタンザナイトとジルコンの10石が追加され全29種になった。"
   },
   "today_topic": {
-    "text": "1902年 - 教科書疑獄事件で200名以上が摘発される。",
+    "text": "2021年 - 全国宝石卸商協同組合により日本の誕生石が63年ぶりに改訂される。2月にクリソベリル・キャッツ・アイ、3月にブラッドストーンとアイオライト、4月にモルガナイト、6月にアレキサンドライト、7月にスフェーン、8月にスピネル、9月にクンツァイト、12月にタンザナイトとジルコンの10石が追加され全29種になった。",
     "keywords_ja": [
-      "教科書疑獄事件で",
-      "名以上が摘発される"
+      "全国宝石卸商協同組合により日本の誕生石が",
+      "年ぶりに改訂される",
+      "月にクリソベリル・キャッツ・アイ",
+      "月にブラッドストーンとアイオライト",
+      "月にモルガナイト"
     ],
     "keywords_en": [
-      "教科書疑獄事件"
+      "全国宝石卸商協同組合"
     ]
   },
   "paper": {
-    "title": "Research on New-Style Primer Readers in the Late Qing Dynasty: From Traditional Primer Education to Modern Education [晚清新式蒙学教材研究: 从传统蒙学到现代教育]",
-    "author": "Liu, X.",
+    "title": "Stiegler on youth: Florian, Greta, Parrhesia",
+    "author": "Bradley, J.",
     "authors": [
-      "Liu, X."
+      "Bradley, J."
     ],
     "connection": "",
-    "journal": "History of Education",
-    "issn": "0046-760X",
+    "journal": "Educational Philosophy and Theory",
+    "issn": "0013-1857",
     "year": 2026,
-    "doi": "10.1080/0046760x.2026.2682867",
-    "doi_url": "https://doi.org/10.1080/0046760x.2026.2682867",
+    "doi": "10.1080/00131857.2026.2726403",
+    "doi_url": "https://doi.org/10.1080/00131857.2026.2726403",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
