@@ -1,36 +1,36 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T04:13:21+09:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T04:26:56+09:00",
   "flow": "primary",
   "event": {
-    "year": "2021",
-    "text": "全国宝石卸商協同組合により日本の誕生石が63年ぶりに改訂される。2月にクリソベリル・キャッツ・アイ、3月にブラッドストーンとアイオライト、4月にモルガナイト、6月にアレキサンドライト、7月にスフェーン、8月にスピネル、9月にクンツァイト、12月にタンザナイトとジルコンの10石が追加され全29種になった。"
+    "year": "1964",
+    "text": "智行ちゃん誘拐殺人事件: 元俳優の男が、宮城県仙台市で会社社長の三男である幼稚園児（当時5歳）を虚偽の電話で呼び出して誘拐・殺害、男児の家族に身代金を要求。"
   },
   "today_topic": {
-    "text": "2021年 - 全国宝石卸商協同組合により日本の誕生石が63年ぶりに改訂される。2月にクリソベリル・キャッツ・アイ、3月にブラッドストーンとアイオライト、4月にモルガナイト、6月にアレキサンドライト、7月にスフェーン、8月にスピネル、9月にクンツァイト、12月にタンザナイトとジルコンの10石が追加され全29種になった。",
+    "text": "1964年 - 智行ちゃん誘拐殺人事件: 元俳優の男が、宮城県仙台市で会社社長の三男である幼稚園児（当時5歳）を虚偽の電話で呼び出して誘拐・殺害、男児の家族に身代金を要求。",
     "keywords_ja": [
-      "全国宝石卸商協同組合により日本の誕生石が",
-      "年ぶりに改訂される",
-      "月にクリソベリル・キャッツ・アイ",
-      "月にブラッドストーンとアイオライト",
-      "月にモルガナイト"
+      "智行ちゃん誘拐殺人事件",
+      "元俳優の男が",
+      "宮城県仙台市で会社社長の三男である幼稚園児",
+      "当時",
+      "を虚偽の電話で呼び出して誘拐・殺害"
     ],
     "keywords_en": [
-      "全国宝石卸商協同組合"
+      "智行ちゃん誘拐殺人事件:"
     ]
   },
   "paper": {
-    "title": "Stiegler on youth: Florian, Greta, Parrhesia",
-    "author": "Bradley, J.",
+    "title": "Yang Yi and Yu Bin, Yibainian, xuduo ren, xuduo shi: Yang Yi koushu zizhuan 一百年, 許多人, 許多事: 楊苡口述自傳 (One Hundred Years, Many People, Many Things: Yang Yi’s Oral Autobiography)Yang Yi and Yu Bin 楊 苡, 余 斌, Yibainian, xuduo ren, xuduo shi: Yang Yi koushu zizhuan 一百年, 許多人, 許多事: 楊苡口述自傳 (One Hundred Years, Many People, Many Things: Yang Yi’s Oral Autobiography). Nanjing: Yilin Press, 2023. 425 pp. ISBN: 9787544792745 (Paper). RMB 108.",
+    "author": "Liu, S.",
     "authors": [
-      "Bradley, J."
+      "Liu, S."
     ],
     "connection": "",
-    "journal": "Educational Philosophy and Theory",
-    "issn": "0013-1857",
-    "year": 2026,
-    "doi": "10.1080/00131857.2026.2726403",
-    "doi_url": "https://doi.org/10.1080/00131857.2026.2726403",
+    "journal": "Chinese Studies in History",
+    "issn": "0009-4633",
+    "year": 2023,
+    "doi": "10.1080/00094633.2023.2244397",
+    "doi_url": "https://doi.org/10.1080/00094633.2023.2244397",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
