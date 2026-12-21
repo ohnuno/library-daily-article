@@ -1,36 +1,33 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T04:26:56+09:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T07:41:20+09:00",
   "flow": "primary",
   "event": {
-    "year": "1964",
-    "text": "智行ちゃん誘拐殺人事件: 元俳優の男が、宮城県仙台市で会社社長の三男である幼稚園児（当時5歳）を虚偽の電話で呼び出して誘拐・殺害、男児の家族に身代金を要求。"
+    "year": "1938",
+    "text": "南アフリカのカルムナ川沖で、絶滅したとされていたシーラカンスの生存を確認。"
   },
   "today_topic": {
-    "text": "1964年 - 智行ちゃん誘拐殺人事件: 元俳優の男が、宮城県仙台市で会社社長の三男である幼稚園児（当時5歳）を虚偽の電話で呼び出して誘拐・殺害、男児の家族に身代金を要求。",
+    "text": "1938年 - 南アフリカのカルムナ川沖で、絶滅したとされていたシーラカンスの生存を確認。",
     "keywords_ja": [
-      "智行ちゃん誘拐殺人事件",
-      "元俳優の男が",
-      "宮城県仙台市で会社社長の三男である幼稚園児",
-      "当時",
-      "を虚偽の電話で呼び出して誘拐・殺害"
+      "南アフリカのカルムナ川沖で",
+      "絶滅したとされていたシーラカンスの生存を確認"
     ],
     "keywords_en": [
-      "智行ちゃん誘拐殺人事件:"
+      "南アフリカ"
     ]
   },
   "paper": {
-    "title": "Yang Yi and Yu Bin, Yibainian, xuduo ren, xuduo shi: Yang Yi koushu zizhuan 一百年, 許多人, 許多事: 楊苡口述自傳 (One Hundred Years, Many People, Many Things: Yang Yi’s Oral Autobiography)Yang Yi and Yu Bin 楊 苡, 余 斌, Yibainian, xuduo ren, xuduo shi: Yang Yi koushu zizhuan 一百年, 許多人, 許多事: 楊苡口述自傳 (One Hundred Years, Many People, Many Things: Yang Yi’s Oral Autobiography). Nanjing: Yilin Press, 2023. 425 pp. ISBN: 9787544792745 (Paper). RMB 108.",
-    "author": "Liu, S.",
+    "title": "Nanfang de xiangxiang: Huanjing, Shenti, Jibing, Quanqiuhua gonggou xiade jinshi Huanan 南方的想像: 環境、身體、疾病、全球化共構下的近世華南 (A South Imagined: China’s “South” Co-produced by Environment, Body, Diseases, and Globalization in the Modern Period).",
+    "author": "Ma, L.",
     "authors": [
-      "Liu, S."
+      "Ma, L."
     ],
     "connection": "",
     "journal": "Chinese Studies in History",
     "issn": "0009-4633",
-    "year": 2023,
-    "doi": "10.1080/00094633.2023.2244397",
-    "doi_url": "https://doi.org/10.1080/00094633.2023.2244397",
+    "year": 2026,
+    "doi": "10.1080/00094633.2026.2710593",
+    "doi_url": "https://doi.org/10.1080/00094633.2026.2710593",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
