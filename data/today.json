@@ -1,33 +1,35 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T07:41:20+09:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:56:39+09:00",
   "flow": "primary",
   "event": {
-    "year": "1938",
-    "text": "南アフリカのカルムナ川沖で、絶滅したとされていたシーラカンスの生存を確認。"
+    "year": "2011",
+    "text": "日本初の旅行会社専用列車、近畿日本鉄道15400系「かぎろひ」が運用開始。"
   },
   "today_topic": {
-    "text": "1938年 - 南アフリカのカルムナ川沖で、絶滅したとされていたシーラカンスの生存を確認。",
+    "text": "2011年 - 日本初の旅行会社専用列車、近畿日本鉄道15400系「かぎろひ」が運用開始。",
     "keywords_ja": [
-      "南アフリカのカルムナ川沖で",
-      "絶滅したとされていたシーラカンスの生存を確認"
+      "日本初の旅行会社専用列車",
+      "近畿日本鉄道",
+      "かぎろひ",
+      "が運用開始"
     ],
     "keywords_en": [
-      "南アフリカ"
+      "日本初"
     ]
   },
   "paper": {
-    "title": "Nanfang de xiangxiang: Huanjing, Shenti, Jibing, Quanqiuhua gonggou xiade jinshi Huanan 南方的想像: 環境、身體、疾病、全球化共構下的近世華南 (A South Imagined: China’s “South” Co-produced by Environment, Body, Diseases, and Globalization in the Modern Period).",
-    "author": "Ma, L.",
+    "title": "Literature and Media in Shanghai During the Japanese Occupation: Cultural Activities of Chinese Collaborators with Japan 日本占領期上海の文学とメディア: 「対日協力者」の文化活動",
+    "author": "Jie, G.",
     "authors": [
-      "Ma, L."
+      "Jie, G."
     ],
     "connection": "",
     "journal": "Chinese Studies in History",
     "issn": "0009-4633",
-    "year": 2026,
-    "doi": "10.1080/00094633.2026.2710593",
-    "doi_url": "https://doi.org/10.1080/00094633.2026.2710593",
+    "year": 2024,
+    "doi": "10.1080/00094633.2024.2376994",
+    "doi_url": "https://doi.org/10.1080/00094633.2024.2376994",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"

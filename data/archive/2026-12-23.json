@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T05:56:39+09:00",
+  "flow": "primary",
+  "event": {
+    "year": "2011",
+    "text": "日本初の旅行会社専用列車、近畿日本鉄道15400系「かぎろひ」が運用開始。"
+  },
+  "today_topic": {
+    "text": "2011年 - 日本初の旅行会社専用列車、近畿日本鉄道15400系「かぎろひ」が運用開始。",
+    "keywords_ja": [
+      "日本初の旅行会社専用列車",
+      "近畿日本鉄道",
+      "かぎろひ",
+      "が運用開始"
+    ],
+    "keywords_en": [
+      "日本初"
+    ]
+  },
+  "paper": {
+    "title": "Literature and Media in Shanghai During the Japanese Occupation: Cultural Activities of Chinese Collaborators with Japan 日本占領期上海の文学とメディア: 「対日協力者」の文化活動",
+    "author": "Jie, G.",
+    "authors": [
+      "Jie, G."
+    ],
+    "connection": "",
+    "journal": "Chinese Studies in History",
+    "issn": "0009-4633",
+    "year": 2024,
+    "doi": "10.1080/00094633.2024.2376994",
+    "doi_url": "https://doi.org/10.1080/00094633.2024.2376994",
+    "abstract_original": "",
+    "abstract_ja": "",
+    "db_id": "taylor-francis-ssh"
+  },
+  "database": {
+    "id": "taylor-francis-ssh",
+    "name": "Taylor & Francis SSH Library",
+    "description": "社会科学・人文科学分野の1,400誌以上を収録するジャーナルパッケージ。1997年以降のバックファイルにアクセス可能。",
+    "url": "https://www.tandfonline.com/",
+    "access_note": "大学ネットワークまたはVPN接続が必要",
+    "ip_restricted": true
+  }
+}
