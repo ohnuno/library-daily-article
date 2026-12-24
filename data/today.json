@@ -1,33 +1,30 @@
 {
-  "date": "2026-12-24",
-  "generated_at": "2026-12-24T05:49:49+09:00",
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T05:45:55+09:00",
   "flow": "primary",
   "event": {
-    "year": "1865",
-    "text": "南部連合の退役軍人らがクー・クラックス・クラン (KKK) を設立。"
+    "year": "",
+    "text": "274年 - ソル・インウィクトゥスの寺院がアウレリアヌス帝によって献上される。"
   },
   "today_topic": {
-    "text": "1865年 - 南部連合の退役軍人らがクー・クラックス・クラン (KKK) を設立。",
+    "text": "274年 - ソル・インウィクトゥスの寺院がアウレリアヌス帝によって献上される。",
     "keywords_ja": [
-      "南部連合の退役軍人らがクー・クラックス・クラン",
-      "を設立"
+      "ソル・インウィクトゥスの寺院がアウレリアヌス帝によって献上される"
     ],
     "keywords_en": [
-      "南部連合"
+      "274年"
     ]
   },
   "paper": {
-    "title": "Nanfang de xiangxiang: Huanjing, Shenti, Jibing, Quanqiuhua gonggou xiade jinshi Huanan 南方的想像: 環境、身體、疾病、全球化共構下的近世華南 (A South Imagined: China’s “South” Co-produced by Environment, Body, Diseases, and Globalization in the Modern Period).",
-    "author": "Ma, L.",
-    "authors": [
-      "Ma, L."
-    ],
+    "title": "Books received",
+    "author": "",
+    "authors": [],
     "connection": "",
-    "journal": "Chinese Studies in History",
-    "issn": "0009-4633",
-    "year": 2026,
-    "doi": "10.1080/00094633.2026.2710593",
-    "doi_url": "https://doi.org/10.1080/00094633.2026.2710593",
+    "journal": "Survival",
+    "issn": "0039-6338",
+    "year": 1968,
+    "doi": "10.1080/00396336808440900",
+    "doi_url": "https://doi.org/10.1080/00396336808440900",
     "abstract_original": "",
     "abstract_ja": "",
     "db_id": "taylor-francis-ssh"
